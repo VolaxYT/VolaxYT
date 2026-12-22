@@ -32,7 +32,6 @@
   | [CitiesbuilderNSI](https://github.com/VolaxYT/CitiesbuilderNSI) |![g](https://github.com/VolaxYT/VolaxYT/blob/main/python-normal.svg)    | Building a street in python (course project).                       |  
   | [Puissance 4](https://github.com/VolaxYT/Puissance4)            |![g](https://github.com/VolaxYT/VolaxYT/blob/main/python-normal.svg)    | 'Connect 4' game (course project).                                  | 
 ## 📦 Stats 
-![VolaxYT_'s Github Stats](https://github-stats-extended.vercel.app/api/?username=volaxyt&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=VolaxYT%27s+Stats&disable_animations=true&number_format=long&show=prs_reviewed)
 ![VolaxYT_'s Wakatime Stats](https://github-stats-extended.vercel.app/api/wakatime?username=Volax&range=all_time&langs_count=15)
 <br>
 
